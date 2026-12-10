@@ -1,0 +1,23 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+app/build/
+app/.dart_tool/
+pubspec.lock
+
+# Android
+app/android/local.properties
+app/android/app/google-services.json
+*.keystore
+*.jks
+key.properties
+
+# Secrets / env
+.env
+*.env
+
+# OS / editors
+.DS_Store
+.idea/
+*.iml

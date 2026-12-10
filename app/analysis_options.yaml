@@ -1,0 +1,11 @@
+analyzer:
+  errors:
+    unused_import: warning
+  exclude:
+    - build/**
+    - android/**
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_final_locals

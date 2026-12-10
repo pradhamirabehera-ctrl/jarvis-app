@@ -1,0 +1,25 @@
+name: jarvis
+description: "Jarvis - free Hindi/English voice assistant with phone tools."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+# Zero third-party dependencies on purpose: speech recognition, TTS and all
+# phone tools use Android platform APIs through a MethodChannel (see
+# android/.../MainActivity.kt), and Gemini is called with dart:io HttpClient.
+# This keeps the build free, offline-friendly and reproducible.
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
